@@ -1,9 +1,9 @@
 {
   "generatedFrom": "gtfs.zip",
-  "generatedAt": "2026-12-07T14:26:13.337Z",
+  "generatedAt": "2026-12-11T20:16:43.523Z",
   "agencyId": "2",
   "serviceMode": "all-days",
-  "serviceCount": 37002,
+  "serviceCount": 40175,
   "stationCount": 66,
   "pairCount": 22,
   "stations": [
@@ -10627,6 +10627,15 @@
         ]
       },
       {
+        "trainNumber": "8780",
+        "departureTime": "22:50:00",
+        "arrivalTime": "23:28:00",
+        "routeId": "45682",
+        "days": [
+          2
+        ]
+      },
+      {
         "trainNumber": "780",
         "departureTime": "23:02:00",
         "arrivalTime": "23:39:00",
@@ -10637,6 +10646,15 @@
           2,
           3,
           4
+        ]
+      },
+      {
+        "trainNumber": "8780",
+        "departureTime": "23:15:00",
+        "arrivalTime": "23:52:00",
+        "routeId": "45682",
+        "days": [
+          1
         ]
       },
       {
@@ -10659,6 +10677,15 @@
         "routeId": "34628",
         "days": [
           6
+        ]
+      },
+      {
+        "trainNumber": "8784",
+        "departureTime": "23:59:00",
+        "arrivalTime": "24:37:00",
+        "routeId": "45681",
+        "days": [
+          1
         ]
       }
     ],
@@ -11710,6 +11737,15 @@
         ]
       },
       {
+        "trainNumber": "8780",
+        "departureTime": "22:50:00",
+        "arrivalTime": "23:24:00",
+        "routeId": "45682",
+        "days": [
+          2
+        ]
+      },
+      {
         "trainNumber": "780",
         "departureTime": "23:02:00",
         "arrivalTime": "23:36:00",
@@ -11720,6 +11756,15 @@
           2,
           3,
           4
+        ]
+      },
+      {
+        "trainNumber": "8780",
+        "departureTime": "23:15:00",
+        "arrivalTime": "23:49:00",
+        "routeId": "45682",
+        "days": [
+          1
         ]
       },
       {
@@ -11742,6 +11787,15 @@
         "routeId": "34628",
         "days": [
           6
+        ]
+      },
+      {
+        "trainNumber": "8784",
+        "departureTime": "23:59:00",
+        "arrivalTime": "24:33:00",
+        "routeId": "45681",
+        "days": [
+          1
         ]
       }
     ],
@@ -12427,6 +12481,15 @@
         ]
       },
       {
+        "trainNumber": "8780",
+        "departureTime": "22:50:00",
+        "arrivalTime": "23:19:00",
+        "routeId": "45682",
+        "days": [
+          2
+        ]
+      },
+      {
         "trainNumber": "780",
         "departureTime": "23:02:00",
         "arrivalTime": "23:31:00",
@@ -12437,6 +12500,15 @@
           2,
           3,
           4
+        ]
+      },
+      {
+        "trainNumber": "8780",
+        "departureTime": "23:15:00",
+        "arrivalTime": "23:44:00",
+        "routeId": "45682",
+        "days": [
+          1
         ]
       },
       {
@@ -12459,6 +12531,15 @@
         "routeId": "34628",
         "days": [
           6
+        ]
+      },
+      {
+        "trainNumber": "8784",
+        "departureTime": "23:59:00",
+        "arrivalTime": "24:28:00",
+        "routeId": "45681",
+        "days": [
+          1
         ]
       }
     ],
@@ -13240,6 +13321,15 @@
         ]
       },
       {
+        "trainNumber": "8780",
+        "departureTime": "22:50:00",
+        "arrivalTime": "23:10:00",
+        "routeId": "45682",
+        "days": [
+          2
+        ]
+      },
+      {
         "trainNumber": "780",
         "departureTime": "23:02:00",
         "arrivalTime": "23:22:00",
@@ -13250,6 +13340,15 @@
           2,
           3,
           4
+        ]
+      },
+      {
+        "trainNumber": "8780",
+        "departureTime": "23:15:00",
+        "arrivalTime": "23:35:00",
+        "routeId": "45682",
+        "days": [
+          1
         ]
       },
       {
@@ -13272,6 +13371,15 @@
         "routeId": "34628",
         "days": [
           6
+        ]
+      },
+      {
+        "trainNumber": "8784",
+        "departureTime": "23:59:00",
+        "arrivalTime": "24:19:00",
+        "routeId": "45681",
+        "days": [
+          1
         ]
       }
     ],
@@ -14124,5 +14232,5 @@
       }
     ]
   },
-  "version": "0.6.7"
+  "version": "0.6.8"
 }
