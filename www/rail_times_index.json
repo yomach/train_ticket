@@ -1,9 +1,9 @@
 {
   "generatedFrom": "gtfs.zip",
-  "generatedAt": "2026-12-07T14:26:13.337Z",
+  "generatedAt": "2026-12-26T10:43:54.462Z",
   "agencyId": "2",
   "serviceMode": "all-days",
-  "serviceCount": 37002,
+  "serviceCount": 33167,
   "stationCount": 66,
   "pairCount": 22,
   "stations": [
@@ -288,6 +288,19 @@
         ]
       },
       {
+        "trainNumber": "545",
+        "departureTime": "06:19:00",
+        "arrivalTime": "06:40:00",
+        "routeId": "41680",
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
         "trainNumber": "6543",
         "departureTime": "06:49:00",
         "arrivalTime": "07:10:00",
@@ -512,10 +525,36 @@
         ]
       },
       {
+        "trainNumber": "575",
+        "departureTime": "15:19:00",
+        "arrivalTime": "15:40:00",
+        "routeId": "34190",
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
         "trainNumber": "577",
         "departureTime": "15:49:00",
         "arrivalTime": "16:10:00",
         "routeId": "32454",
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "trainNumber": "579",
+        "departureTime": "16:19:00",
+        "arrivalTime": "16:40:00",
+        "routeId": "34192",
         "days": [
           0,
           1,
@@ -538,10 +577,36 @@
         ]
       },
       {
+        "trainNumber": "583",
+        "departureTime": "17:19:00",
+        "arrivalTime": "17:40:00",
+        "routeId": "34194",
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
         "trainNumber": "585",
         "departureTime": "17:49:00",
         "arrivalTime": "18:12:00",
         "routeId": "32458",
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "trainNumber": "587",
+        "departureTime": "18:19:00",
+        "arrivalTime": "18:40:00",
+        "routeId": "34196",
         "days": [
           0,
           1,
@@ -2228,15 +2293,6 @@
         ]
       },
       {
-        "trainNumber": "6701",
-        "departureTime": "00:40:00",
-        "arrivalTime": "01:29:00",
-        "routeId": "35175",
-        "days": [
-          5
-        ]
-      },
-      {
         "trainNumber": "701",
         "departureTime": "00:40:00",
         "arrivalTime": "01:29:00",
@@ -3798,15 +3854,6 @@
         ]
       },
       {
-        "trainNumber": "6701",
-        "departureTime": "00:47:00",
-        "arrivalTime": "01:29:00",
-        "routeId": "35175",
-        "days": [
-          5
-        ]
-      },
-      {
         "trainNumber": "701",
         "departureTime": "00:47:00",
         "arrivalTime": "01:29:00",
@@ -4638,6 +4685,19 @@
         ]
       },
       {
+        "trainNumber": "545",
+        "departureTime": "06:13:00",
+        "arrivalTime": "06:40:00",
+        "routeId": "41680",
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
         "trainNumber": "6543",
         "departureTime": "06:43:00",
         "arrivalTime": "07:10:00",
@@ -4862,10 +4922,36 @@
         ]
       },
       {
+        "trainNumber": "575",
+        "departureTime": "15:13:00",
+        "arrivalTime": "15:40:00",
+        "routeId": "34190",
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
         "trainNumber": "577",
         "departureTime": "15:43:00",
         "arrivalTime": "16:10:00",
         "routeId": "32454",
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "trainNumber": "579",
+        "departureTime": "16:13:00",
+        "arrivalTime": "16:40:00",
+        "routeId": "34192",
         "days": [
           0,
           1,
@@ -4888,10 +4974,36 @@
         ]
       },
       {
+        "trainNumber": "583",
+        "departureTime": "17:13:00",
+        "arrivalTime": "17:40:00",
+        "routeId": "34194",
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
         "trainNumber": "585",
         "departureTime": "17:43:00",
         "arrivalTime": "18:12:00",
         "routeId": "32458",
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "trainNumber": "587",
+        "departureTime": "18:13:00",
+        "arrivalTime": "18:40:00",
+        "routeId": "34196",
         "days": [
           0,
           1,
@@ -4964,15 +5076,6 @@
       }
     ],
     "4600_680": [
-      {
-        "trainNumber": "6701",
-        "departureTime": "00:50:00",
-        "arrivalTime": "01:29:00",
-        "routeId": "35175",
-        "days": [
-          5
-        ]
-      },
       {
         "trainNumber": "701",
         "departureTime": "00:50:00",
@@ -6680,10 +6783,36 @@
         ]
       },
       {
+        "trainNumber": "574",
+        "departureTime": "15:33:00",
+        "arrivalTime": "15:48:00",
+        "routeId": "34189",
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
         "trainNumber": "576",
         "departureTime": "16:03:00",
         "arrivalTime": "16:18:00",
         "routeId": "32453",
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "trainNumber": "578",
+        "departureTime": "16:33:00",
+        "arrivalTime": "16:48:00",
+        "routeId": "34191",
         "days": [
           0,
           1,
@@ -6706,10 +6835,36 @@
         ]
       },
       {
+        "trainNumber": "582",
+        "departureTime": "17:33:00",
+        "arrivalTime": "17:48:00",
+        "routeId": "34193",
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
         "trainNumber": "584",
         "departureTime": "18:03:00",
         "arrivalTime": "18:18:00",
         "routeId": "32457",
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "trainNumber": "586",
+        "departureTime": "18:33:00",
+        "arrivalTime": "18:48:00",
+        "routeId": "34195",
         "days": [
           0,
           1,
@@ -10474,6 +10629,15 @@
         ]
       },
       {
+        "trainNumber": "8714",
+        "departureTime": "18:38:00",
+        "arrivalTime": "19:14:00",
+        "routeId": "45860",
+        "days": [
+          6
+        ]
+      },
+      {
         "trainNumber": "814",
         "departureTime": "18:41:00",
         "arrivalTime": "19:22:00",
@@ -10624,6 +10788,15 @@
         "routeId": "44891",
         "days": [
           6
+        ]
+      },
+      {
+        "trainNumber": "8780",
+        "departureTime": "22:50:00",
+        "arrivalTime": "23:28:00",
+        "routeId": "45682",
+        "days": [
+          2
         ]
       },
       {
@@ -10914,10 +11087,36 @@
         ]
       },
       {
+        "trainNumber": "574",
+        "departureTime": "15:33:00",
+        "arrivalTime": "15:56:00",
+        "routeId": "34189",
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
         "trainNumber": "576",
         "departureTime": "16:03:00",
         "arrivalTime": "16:26:00",
         "routeId": "32453",
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "trainNumber": "578",
+        "departureTime": "16:33:00",
+        "arrivalTime": "16:56:00",
+        "routeId": "34191",
         "days": [
           0,
           1,
@@ -10940,10 +11139,36 @@
         ]
       },
       {
+        "trainNumber": "582",
+        "departureTime": "17:33:00",
+        "arrivalTime": "17:56:00",
+        "routeId": "34193",
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
         "trainNumber": "584",
         "departureTime": "18:03:00",
         "arrivalTime": "18:26:00",
         "routeId": "32457",
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "trainNumber": "586",
+        "departureTime": "18:33:00",
+        "arrivalTime": "18:56:00",
+        "routeId": "34195",
         "days": [
           0,
           1,
@@ -11557,6 +11782,15 @@
         ]
       },
       {
+        "trainNumber": "8714",
+        "departureTime": "18:38:00",
+        "arrivalTime": "19:09:00",
+        "routeId": "45860",
+        "days": [
+          6
+        ]
+      },
+      {
         "trainNumber": "814",
         "departureTime": "18:41:00",
         "arrivalTime": "19:17:00",
@@ -11707,6 +11941,15 @@
         "routeId": "44891",
         "days": [
           6
+        ]
+      },
+      {
+        "trainNumber": "8780",
+        "departureTime": "22:50:00",
+        "arrivalTime": "23:24:00",
+        "routeId": "45682",
+        "days": [
+          2
         ]
       },
       {
@@ -12424,6 +12667,15 @@
         "routeId": "44891",
         "days": [
           6
+        ]
+      },
+      {
+        "trainNumber": "8780",
+        "departureTime": "22:50:00",
+        "arrivalTime": "23:19:00",
+        "routeId": "45682",
+        "days": [
+          2
         ]
       },
       {
@@ -13240,6 +13492,15 @@
         ]
       },
       {
+        "trainNumber": "8780",
+        "departureTime": "22:50:00",
+        "arrivalTime": "23:10:00",
+        "routeId": "45682",
+        "days": [
+          2
+        ]
+      },
+      {
         "trainNumber": "780",
         "departureTime": "23:02:00",
         "arrivalTime": "23:22:00",
@@ -13295,15 +13556,6 @@
           1,
           2,
           4
-        ]
-      },
-      {
-        "trainNumber": "6701",
-        "departureTime": "01:02:00",
-        "arrivalTime": "01:29:00",
-        "routeId": "35175",
-        "days": [
-          5
         ]
       },
       {
@@ -14124,5 +14376,5 @@
       }
     ]
   },
-  "version": "0.6.7"
+  "version": "0.6.8"
 }
